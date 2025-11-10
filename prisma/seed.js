@@ -754,7 +754,7 @@ async function main() {
       foundById: 20,
     },
     {
-      title: "Chaves do carro (VW)",
+      title: "Chaves do carro",
       description: "Chave canivete Volkswagen com chaveiro do Star Wars.",
       location: "Estacionamento",
       imageUrl: "https://i.ibb.co/35Dmr2Sb/tiguan-1.jpg",
@@ -1428,3 +1428,5 @@ main()
     await prisma.$disconnect();
     process.exit(1);
   });
+
+  //Finalização do seed
